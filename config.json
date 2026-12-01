@@ -1,0 +1,12 @@
+{
+  "map_enabled": true,
+  "message": "",
+  "notice": "",
+  "min_version": "",
+  "features": {
+    "web_map": true,
+    "full_map": true,
+    "arrows": true,
+    "course": true
+  }
+}
