@@ -1,6 +1,6 @@
 {
-  "map_enabled": false,
-  "message": "Тех Работы",
+  "map_enabled": true,
+  "message": "",
   "notice": "",
   "min_version": "",
   "features": {
